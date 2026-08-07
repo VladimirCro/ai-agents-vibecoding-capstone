@@ -1,0 +1,200 @@
+{
+ "date": "2026-08-07",
+ "generated_utc": "2026-08-07T20:59:35+00:00",
+ "project": "AI Agents Intensive Vibe Coding",
+ "snapshot_tool_version": "2.58.0",
+ "transcripts_roots": [
+  "/home/workdev/.claude/projects"
+ ],
+ "degraded_sources": [
+  "session_cost"
+ ],
+ "unreliable_sources": [],
+ "headline": {
+  "total_usd": null,
+  "lead_usd": null,
+  "subagent_usd": null,
+  "priced_requests": null,
+  "context_reread_factor": null,
+  "coordination_usd": null,
+  "coordination_pct": null,
+  "sessions_priced": null,
+  "usd_per_session": null,
+  "usd_per_request": null,
+  "ledger_verdict": "clean",
+  "malformed_ledgers": 0,
+  "overridden_model_pins": 0,
+  "spawns_total": 0,
+  "agent_log_events": 65,
+  "agent_log_attributed_pct": 0.0,
+  "real_drift": 0,
+  "total_tasks": 3,
+  "deferral_debt": 0
+ },
+ "sources": {
+  "agent_insights": {
+   "status": "ok",
+   "exit": 0,
+   "argv": [
+    "/home/workdev/repos/github/public/AI Agents Intensive Vibe Coding/scripts/agent-insights.py",
+    "/home/workdev/repos/github/public/AI Agents Intensive Vibe Coding",
+    "--json",
+    "--cache",
+    "--transcripts-root",
+    "/home/workdev/.claude/projects"
+   ],
+   "data": {
+    "project": "AI Agents Intensive Vibe Coding",
+    "agent_log": {
+     "events": 65,
+     "last_event_age_days": 46.0,
+     "span": "2026-06-20..2026-06-22",
+     "attributed_pct": 0.0,
+     "by_agent_type": {},
+     "by_tier": {},
+     "spawns_with_nonspecs_changes_pct(raw)": 21.5,
+     "spawns_with_nonspecs_changes_pct(net_of_preexisting)": 21.5,
+     "median_changes_when_nonzero": 6,
+     "max_changes_single_spawn": 33,
+     "stash_alert_events": 0,
+     "specs_output_measured": "0/65 (rest predate hook 2.18.3 — unmeasured, not silent)",
+     "spawns_producing_no_specs_change": "not measurable (no event carries specs_changes)",
+     "streams_returning_without_closeout": 0,
+     "spawns_from_worktrees": "none recorded",
+     "events_with_live_background": 0,
+     "non_spawn_events": "none",
+     "bg_event_sessions": "0 distinct"
+    },
+    "reviews": {
+     "files_total": 1,
+     "template_reviews": 1,
+     "verdicts": {
+      "CONDITIONAL": 1
+     },
+     "evidence_basis": {
+      "absent (pre-v2.13.1 review)": 1
+     },
+     "findings_by_severity": {
+      "Critical": 0
+     },
+     "PASS_with_open_critical": []
+    },
+    "tasks": {
+     "total": 3,
+     "status": {
+      "tested": 2,
+      "pending": 1
+     },
+     "wip_awaiting_qa_or_close": 0
+    },
+    "gates": {
+     "gate_a_entries": 1,
+     "gate_b_entries": 1,
+     "spec_validation_coverage(entries carrying the field)": "1/1",
+     "spec_validation_labels(canonical/synonym)": "1/0",
+     "verify_run_coverage(entries carrying the field)": "0/1",
+     "verify_run_labels(canonical/synonym)": "0/0",
+     "verify_run_identified(SHA or CI run id, any label)": "0/1",
+     "goal_fit_lines/gate_a_entries": "0/1",
+     "goal_verdict_lines/gate_b_entries": "0/1",
+     "goal_checked_gates(entries carrying >=1 goal line)": 0,
+     "goal_outcomes(amendments/Escalate-goal decisions)": "0/0",
+     "goal_sunset": "not met (0 goal-checked gate entries, 0 amendments, 0 Escalate-goal decisions — distinct from `escalations_recorded` below, which counts E1-E6 `Escalated:` lines)",
+     "uat_debt_lines(surfacing hint, not an open-item count)": 0,
+     "uat_debt_labels(canonical/drifted)": "0/0",
+     "delegated_share(decision_lines/gate_entries)": "0/2",
+     "escalations_recorded(E1-E6 `Escalated:` lines)": 0,
+     "delegation_theater": "ok",
+     "e1_violations(no-goal entry self-decided)": 0,
+     "uat_queue(open/closed)": "0/1  unresolved=0",
+     "gate_field_completeness(last 5 entries)": "0/2",
+     "veto_digest(presented/delegated_lines)": "0/0"
+    },
+    "escape_funnel": {
+     "ledger_files": 1,
+     "features_tracked": 1,
+     "review_fix_cycles": 0,
+     "qa_fix_cycles(past_review)": 0,
+     "hotfixes(past_review_and_qa)": 0,
+     "replans": 0,
+     "documented_bound_breaks": 0,
+     "per_file": {
+      "loop-state.json": {
+       "streams": 1,
+       "closed": false,
+       "state": "unknown",
+       "mtime": "2026-06-21"
+      }
+     },
+     "open_without_closed_state": [
+      "loop-state.json"
+     ],
+     "state_key(status/terminal_state/none; parsed ledgers only)": "0/0/1"
+    },
+    "git": {
+     "commits": 23,
+     "fix_commits": 2,
+     "hotfix_commits": 0,
+     "revert_commits": 0
+    },
+    "malformed_ledgers": {
+     "count": 0,
+     "files": [],
+     "detail": [],
+     "shown": 0,
+     "verdict": "clean"
+    },
+    "cache_economics": {
+     "transcript_roots_searched": [
+      "/home/workdev/.claude/projects"
+     ],
+     "project_slug": "-home-workdev-repos-github-public-AI Agents Intensive Vibe Coding",
+     "session_dirs_matched": "none — no transcripts found for this project slug",
+     "transcript_files_with_billed_requests": 0,
+     "by_agent_type": {},
+     "TOTAL": "NOT CHECKED (no billed assistant messages found under any matched root)",
+     "malformed_transcripts": {
+      "count": 0,
+      "files": [],
+      "detail": []
+     }
+    },
+    "model_overrides": {
+     "spawns_total": 0,
+     "spawns_with_model_param": 0,
+     "overrides_of_declared_pin(tier_actually_changed)": 0,
+     "redundant_same_tier_passes": 0,
+     "adhoc_model_choices(agent_declares_none — correct move)": 0,
+     "by_caller": {},
+     "by_target": {},
+     "detail": [],
+     "roster_pins_read": 13
+    }
+   }
+  },
+  "session_cost": {
+   "status": "failed",
+   "exit": 2,
+   "argv": [
+    "/home/workdev/repos/github/public/AI Agents Intensive Vibe Coding/scripts/report-session-cost.py",
+    "--project-root",
+    "/home/workdev/repos/github/public/AI Agents Intensive Vibe Coding",
+    "--snapshot",
+    "--by-session",
+    "40",
+    "--transcripts-root",
+    "/home/workdev/.claude/projects"
+   ],
+   "stderr_tail": "no transcripts under /home/workdev/.claude/projects/-home-workdev-repos-github-public-AI-Agents-Intensive-Vibe-Coding — nothing measured (NOT zero spend)",
+   "text": ""
+  },
+  "task_drift": {
+   "status": "ok",
+   "exit": 0,
+   "argv": [
+    "/home/workdev/repos/github/public/AI Agents Intensive Vibe Coding/scripts/audit-task-drift.py"
+   ],
+   "text": "============================================================\nTASK DRIFT AUDIT\n============================================================\nRepo:                  /home/workdev/repos/github/public/AI Agents Intensive Vibe Coding\nTotal tasks:           3\nProject active:        True (2 commits, latest 2026-08-07)\nREAL drift:            0  (stalled + status-lag; stale threshold 7d)\nIn-flight (normal WIP):0   |   unmarked deferrals: 0\nDeferral debt:         0  (expired 0 + undated 0; owes a disposition, not a reconcile)\nReconciled (off list): 0 on 0 distinct record(s)  (dated + evidence resolves + within 30d)   |   refused: none\n\nℹ️  2/2 (100%) TERMINAL task(s) are named by NO commit.\n   A closed task no commit names is invisible to every ledger<->history\n   join — at Gate B it reads as never delivered. A high rate means the\n   convention was adopted late; a rate that GROWS means work is landing\n   unnamed now. Watch the trend, and name the ID in the commit subject.\n   e.g. BE-07              status=tested       agent=backend-engineer\n   e.g. QA-01              status=tested       agent=qa-testing-engineer\n\n🔗 EVIDENCE SHAs: 0/0 cited sha(s) are in this history; 0 orphaned.\n   (0 hex-shaped token(s) are not commits in this repo — prose, ids, uuids. A MISTYPED sha is indistinguishable from those and is not checked.)\n\n✓ No drift. (0 in-flight WIP is normal for an open slice.)"
+  }
+ }
+}
