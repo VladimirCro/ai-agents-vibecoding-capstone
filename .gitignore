@@ -68,7 +68,6 @@ scripts/ledger-digest.py
 specs/sessions/.metrics-snapshotted
 scripts/hooks/metrics-snapshot.sh
 scripts/metrics-snapshot.py
-scripts/hooks/bash-output-budget.sh
 specs/sessions/.ctx/
 scripts/hooks/context-budget.sh
 scripts/statusline.sh
@@ -79,7 +78,9 @@ specs/sessions/metrics/
 scripts/hooks/turn-boundary-sentinel.sh
 scripts/hooks/turn_boundary_sentinel.py
 scripts/check-attribution.py
-scripts/flag-ledger.py
 scripts/ledger_io.py
 scripts/hooks/hook_notice.py
 specs/sessions/agent-log.jsonl
+.dev-agents-backup/
+specs/sessions/MIGRATION-REPORT-v3.0.0*.md
+specs/sessions/archive/*-flags-pre-v3*.json

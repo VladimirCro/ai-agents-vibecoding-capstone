@@ -1,6 +1,5 @@
 {
   "feature": "LaunchGuard — three-source contract reconciliation agent",
-  "created_by": "system-architect",
   "created_date": "2026-06-20",
   "schedule_ref": "PLAN.md (10 working days, deadline 2026-07-06 PT)",
   "notes": "Pattern 2 (AI feature): llm-engineer runs BEFORE backend-engineer. devops-local must bootstrap local-CI infra + pgvector docker-compose (NEW_SERVICE) before engineers. The eval harness is the E2E surface (QA). Memory (P2) and canary (stretch) are first to cut.",
